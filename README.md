@@ -1,1 +1,1 @@
-# This is my Amazon Clone i made this website with the help of html and css only
+# This is my Amazon Clone i made this website with the help of html and css on
